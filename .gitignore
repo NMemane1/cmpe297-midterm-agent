@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+.env
+agent/memory/*
+!agent/memory/.gitkeep
+node_modules/
+.DS_Store
+*.db-shm
+*.db-wal

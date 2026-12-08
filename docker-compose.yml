@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  agent:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - agent-data:/app/data
+    environment:
+      - AGENT_DB=/app/data/agent.db
+    restart: unless-stopped
+
+volumes:
+  agent-data:
