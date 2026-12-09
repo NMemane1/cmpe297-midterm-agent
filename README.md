@@ -124,7 +124,7 @@ cmpe297-midterm-agent/
 
 ## Video Walkthrough
 
-[Video Walkthrough](TODO)
+🎬 **Demo Recording:** [Watch on Google Drive](https://drive.google.com/file/d/1VBXhekjzS6TETBJXkTmvZXvpT0KzeXtP/view?usp=sharing)
 
 ## References
 
